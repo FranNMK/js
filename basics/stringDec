@@ -1,0 +1,11 @@
+var firstname = "Francis";
+var lastname = "Kamande";
+
+// string tips & tricks
+    // using qoutes inside strings
+var myStr = "I am a \"double qouted\" string inside \"double qoutes\""
+
+var myStr2 = "<a href=\"http=//www.exmple.com\"></a>"
+var myStr2 = '<a href="http=//www.exmple.com"></a>'
+console.log(myStr)
+console.log(myStr2)
